@@ -1,5 +1,3 @@
-# Compatibility
-
 In Charm, features and mixins can cause conflicts with other mods.  Since the process of testing compatibility with other mods is slow, Charm has some functionality that allows you to blacklist specific Charm mixins.  You can read more about mixin blacklists on the wiki page.
 
 ## Mod list
